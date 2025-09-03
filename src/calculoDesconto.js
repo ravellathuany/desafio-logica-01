@@ -1,4 +1,8 @@
 
+function somarDoisNumeros(valor1, valor2) {
+    return valor1 + valor2;
+}
+
 function calcularDesconto(valor, desconto) {
 
     const porcentagemAtual = 100 - desconto;
@@ -9,5 +13,6 @@ function calcularDesconto(valor, desconto) {
 }
 
 module.exports = {
-    calcularDesconto
+    calcularDesconto,
+    somarDoisNumeros
 }
